@@ -1,0 +1,12 @@
+[
+    {
+        "nome": "João Silva",
+        "matricula": "12345",
+        "funcao": "Desenvolvedor"
+    },
+    {
+        "nome": "Maria Oliveira",
+        "matricula": "67890",
+        "funcao": "Gerente"
+    }
+]
